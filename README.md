@@ -35,6 +35,22 @@ These two workflows form a connected system — one writes, the other reads, rep
 
 ---
 
+# Combined Cycle Power Plant — Electrical Output Prediction
+
+A regression ML project predicting net hourly electrical output (PE) for a Combined Cycle Power Plant, approached with a Technical Product Manager framing: business problem first, model second.
+The project was done as a training project for Duke University's AI Product Management Specialization certification program.
+
+## Project Summary
+
+- **Problem type:** Supervised regression (continuous target: PE, in MW)
+- **Features:** Ambient Temperature (AT), Exhaust Vacuum (V), Ambient Pressure (AP), Relative Humidity (RH)
+- **Models compared:** Linear Regression (baseline) vs. Random Forest, via 5-fold cross-validation
+- **Final model:** Tuned Random Forest
+- **Final test set performance:** MAE 2.42 MW · RMSE 3.45 MW · R² 0.96
+- **Key finding:** Ambient Temperature accounts for ~90% of feature importance, consistent with the physical relationship between air density and gas turbine combustion efficiency
+
+---
+
 # Portfolio Site — Mirza A. Baig
 
 A clean, content-driven personal portfolio for **Mirza A. Baig**, a Technical Product Manager specializing in API-driven data platforms, microservices, and scalable product delivery across Retail, E-Commerce, and Banking.
